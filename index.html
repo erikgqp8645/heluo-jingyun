@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="《河洛精蕴》互动教学站：河图洛书、先后天八卦、揲蓍变占、勾股律吕，九卷三十八课，可动手练习，进度保存在本机。">
+<meta name="theme-color" content="#070911">
+<title>河洛精蕴 · 互动教学站</title>
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/theme-star.css">
+<link rel="stylesheet" href="assets/css/layout.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/labs.css">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap bar">
+    <a class="brand" href="#/">
+      <strong>河洛精蕴</strong>
+      <span>清 · 江永 · 互动教学</span>
+    </a>
+    <nav class="nav">
+      <a href="#/">首页</a>
+      <a href="#/vol/1">课程</a>
+      <a href="#/labs">工具箱</a>
+      <a href="#/daily">每日</a>
+      <a href="#/progress">进度</a>
+    </nav>
+    <div class="rank" id="rankBox"></div>
+  </div>
+</header>
+
+<main id="app"></main>
+
+<noscript>
+  <div class="wrap" style="padding:60px 0;text-align:center;color:#8b8fa3">
+    这个站点需要 JavaScript 才能运行。
+  </div>
+</noscript>
+
+<!-- 基础工具与数据 -->
+<script src="assets/js/core/dom.js"></script>
+<script src="assets/js/data/gua.js"></script>
+<script src="assets/js/data/hetu-luoshu.js"></script>
+<script src="assets/js/data/jiazi.js"></script>
+<script src="assets/js/data/course.js"></script>
+
+<!-- 课程正文，按卷加载 -->
+<script src="assets/js/data/lessons-vol0.js"></script>
+<script src="assets/js/data/lessons-vol1.js"></script>
+<script src="assets/js/data/lessons-vol2.js"></script>
+<script src="assets/js/data/lessons-vol3.js"></script>
+<script src="assets/js/data/lessons-vol4.js"></script>
+<script src="assets/js/data/lessons-vol5.js"></script>
+<script src="assets/js/data/lessons-vol6.js"></script>
+<script src="assets/js/data/lessons-vol7.js"></script>
+<script src="assets/js/data/lessons-vol8.js"></script>
+<script src="assets/js/data/lessons-vol9.js"></script>
+
+<!-- 题库 -->
+<script src="assets/js/data/quiz.js"></script>
+<script src="assets/js/data/quiz-vol2.js"></script>
+
+<!-- 纯算法 -->
+<script src="assets/js/logic/yarrow.js"></script>
+<script src="assets/js/logic/bianzhan.js"></script>
+<script src="assets/js/logic/guachi.js"></script>
+<script src="assets/js/logic/nayin.js"></script>
+<script src="assets/js/logic/lv.js"></script>
+
+<!-- 存储与路由 -->
+<script src="assets/js/core/store.js"></script>
+<script src="assets/js/core/router.js"></script>
+
+<!-- 实验室 -->
+<script src="assets/js/labs/base.js"></script>
+<script src="assets/js/labs/boards.js"></script>
+<script src="assets/js/labs/yarrow.js"></script>
+<script src="assets/js/labs/gua.js"></script>
+<script src="assets/js/labs/math.js"></script>
+<script src="assets/js/labs/music.js"></script>
+<script src="assets/js/labs/cosmos.js"></script>
+
+<!-- 练习引擎 -->
+<script src="assets/js/quiz/engine.js"></script>
+
+<!-- 附录数据 -->
+<script src="assets/js/data/manifest.js"></script>
+
+<!-- 装配 -->
+<script src="assets/js/app.js"></script>
+</body>
+</html>

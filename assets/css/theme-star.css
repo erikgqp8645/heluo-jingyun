@@ -1,0 +1,81 @@
+/* 深色星图主题：天幕、星点、河洛光晕 */
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background:
+    radial-gradient(1200px 800px at 50% -10%, #16203a 0%, transparent 62%),
+    radial-gradient(900px 700px at 8% 12%, rgba(201, 162, 39, .07) 0%, transparent 60%),
+    radial-gradient(900px 700px at 92% 78%, rgba(111, 211, 199, .06) 0%, transparent 60%),
+    linear-gradient(180deg, #070911 0%, #0a0e1a 45%, #070911 100%);
+}
+
+/* 三层星点，越远越稀，缓慢闪烁形成纵深 */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: .9;
+  background-image:
+    radial-gradient(1.1px 1.1px at 12% 22%, rgba(255, 255, 255, .55), transparent 100%),
+    radial-gradient(1.3px 1.3px at 68% 14%, rgba(255, 255, 255, .42), transparent 100%),
+    radial-gradient(.9px .9px at 84% 46%, rgba(232, 200, 106, .5), transparent 100%),
+    radial-gradient(1px 1px at 32% 74%, rgba(255, 255, 255, .38), transparent 100%),
+    radial-gradient(1.2px 1.2px at 55% 88%, rgba(156, 231, 221, .38), transparent 100%),
+    radial-gradient(.8px .8px at 22% 52%, rgba(255, 255, 255, .3), transparent 100%),
+    radial-gradient(1px 1px at 92% 70%, rgba(255, 255, 255, .4), transparent 100%);
+  background-size: 420px 420px, 360px 360px, 300px 300px, 520px 520px, 480px 480px, 260px 260px, 400px 400px;
+  animation: star-breathe 11s ease-in-out infinite alternate;
+}
+
+@keyframes star-breathe {
+  from { opacity: .55; }
+  to   { opacity: .95; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body::after { animation: none; opacity: .8; }
+}
+
+/* 光点：河图的阳数、洛书的奇点都用这一套 */
+.dian {
+  display: inline-block;
+  width: var(--dot, 10px);
+  height: var(--dot, 10px);
+  border-radius: 50%;
+  vertical-align: middle;
+}
+.dian.yang {
+  background: radial-gradient(circle at 35% 32%, var(--gold-bright), var(--gold) 62%, #7a5f12 100%);
+  box-shadow: 0 0 10px var(--gold-glow), 0 0 22px rgba(201, 162, 39, .16);
+}
+.dian.yin {
+  background: transparent;
+  border: 1.5px solid var(--jade);
+  box-shadow: 0 0 9px var(--jade-glow), inset 0 0 6px rgba(111, 211, 199, .22);
+}
+
+/* 标题的微光 */
+h1, h2 { text-shadow: 0 0 26px rgba(201, 162, 39, .12); }
+
+/* 卷首的朱印感 */
+.seal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.1em;
+  height: 2.1em;
+  border: 1.5px solid var(--cinnabar);
+  border-radius: 4px;
+  color: var(--cinnabar);
+  font-family: var(--font-serif);
+  font-size: .82em;
+  line-height: 1.1;
+  letter-spacing: 0;
+  text-align: center;
+  opacity: .85;
+}
